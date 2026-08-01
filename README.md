@@ -24,7 +24,7 @@
 
 ---
 
-## ⚡ Quick start
+## ⚡ Início
 
 ```bash
 git clone https://github.com/lucas-h-rosa/tiktok-streak-automation.git
