@@ -24,7 +24,7 @@
 
 ---
 
-## ⚡ Quick start
+## ⚡ Quick Start
 
 ```bash
 git clone https://github.com/lucas-h-rosa/tiktok-streak-automation.git
@@ -61,21 +61,21 @@ Source code is written in English (identifiers, functions, structure), with comm
 
 ## 🧭 Table of Contents
 
-- [Architecture](#-architecture)
-- [Module Map](#-module-map)
+- [Architecture](#️-architecture)
+- [Module Map](#️-module-map)
 - [Tech Stack](#-tech-stack)
 - [How Login Works](#-how-login-works)
 - [Project Ground Rules](#-project-ground-rules)
-- [Requirements](#-requirements)
+- [Requirements](#️-requirements)
 - [Installation](#-installation)
-- [Environment Configuration](#-environment-configuration)
-- [Usage](#-usage)
+- [Environment Variables](#-environment-variables)
+- [Usage](#️-usage)
 - [Run History](#-run-history)
 - [Human Pacing](#-human-pacing)
 - [Daily Scheduling (Windows)](#-daily-scheduling-windows)
 - [When It Stops Working](#-when-it-stops-working)
-- [Disclaimer](#-disclaimer)
-- [Author](#-author)
+- [Disclaimer](#️-disclaimer)
+- [Author](#‍-author)
 - [License](#-license)
 
 ---
@@ -166,7 +166,7 @@ No credentials live in the repository, login only happens once (until it expires
 
 ---
 
-## 🚀 Installation
+## 🔧 Installation
 
 ```bash
 git clone https://github.com/lucas-h-rosa/tiktok-streak-automation.git
@@ -182,7 +182,7 @@ npm run setup
 
 ---
 
-## 🔐 Environment Configuration
+## 🔐 Environment Variables
 
 ```bash
 cp .env.example .env
@@ -304,12 +304,6 @@ Don't commit `.env`, `.profile/`, or `logs/` - all already covered by `.gitignor
 
 ---
 
-## 📄 License
-
-Licensed under MIT. Feel free to use, modify, and distribute, while keeping the copyright notice and crediting **Lucas Hochmann Rosa**.
-
----
-
 ## 👨‍💻 Author
 
 **Lucas Hochmann Rosa**
@@ -318,5 +312,11 @@ Licensed under MIT. Feel free to use, modify, and distribute, while keeping the 
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
 - Email: contato.lucashrosa@gmail.com
+
+---
+
+## 📄 License
+
+Licensed under MIT. Feel free to use, modify, and distribute, while keeping the copyright notice and crediting **Lucas Hochmann Rosa**.
 
 ---

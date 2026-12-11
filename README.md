@@ -7,14 +7,14 @@
   <a href="https://www.linkedin.com/in/lucas-hochmann-rosa">
     <img src="https://img.shields.io/badge/LinkedIn-Lucas_Hochmann_Rosa-0A66C2?style=for-the-badge&logo=linkedin">
   </a>
-  <a href="#-tecnologias-utilizadas">
+  <a href="#-tecnologias">
     <img src="https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white">
   </a>
-  <a href="#-tecnologias-utilizadas">
+  <a href="#-tecnologias">
     <img src="https://img.shields.io/badge/Playwright-1.58-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-2ea44f?style=for-the-badge">
+    <img src="https://img.shields.io/badge/Licença-MIT-2ea44f?style=for-the-badge">
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## ⚡ Início
+## ⚡ Início Rápido
 
 ```bash
 git clone https://github.com/lucas-h-rosa/tiktok-streak-automation.git
@@ -47,7 +47,7 @@ O código-fonte é escrito em inglês (identificadores, funções, estrutura), c
 
 ---
 
-## ✨ Principais Funcionalidades
+## ✨ Funcionalidades
 
 - Sessão persistente via `launchPersistentContext`: login manual único, sem credenciais armazenadas.
 - Detecção de sessão pelo cookie `sessionid`, em vez de textos de interface que mudam de idioma e versão.
@@ -61,21 +61,21 @@ O código-fonte é escrito em inglês (identificadores, funções, estrutura), c
 
 ## 🧭 Sumário
 
-- [Arquitetura](#-arquitetura)
-- [Mapa dos Módulos](#-mapa-dos-módulos)
-- [Tecnologias utilizadas](#-tecnologias-utilizadas)
+- [Arquitetura](#️-arquitetura)
+- [Mapa dos Módulos](#️-mapa-dos-módulos)
+- [Tecnologias](#-tecnologias)
 - [Como funciona o login](#-como-funciona-o-login)
-- [Regras da construção do projeto](#-regras-da-construção-do-projeto)
-- [Requisitos](#-requisitos)
+- [Regras de construção do projeto](#-regras-de-construção-do-projeto)
+- [Requisitos](#️-requisitos)
 - [Instalação](#-instalação)
-- [Configuração de Ambiente](#-configuração-de-ambiente)
-- [Execução](#-execução)
+- [Variáveis de Ambiente](#-variáveis-de-ambiente)
+- [Execução](#️-execução)
 - [Histórico de execuções](#-histórico-de-execuções)
 - [Ritmo humano](#-ritmo-humano)
 - [Agendamento diário (Windows)](#-agendamento-diário-windows)
 - [Quando parar de funcionar](#-quando-parar-de-funcionar)
-- [Avisos](#-avisos)
-- [Autor](#-autor)
+- [Avisos](#️-avisos)
+- [Autor](#‍-autor)
 - [Licença](#-licença)
 
 ---
@@ -127,7 +127,7 @@ tiktok-streak-automation/
 
 ---
 
-## 🧰 Tecnologias utilizadas
+## 🧰 Tecnologias
 
 **Runtime:** Node.js 20+, ES Modules.
 
@@ -149,7 +149,7 @@ Nenhuma credencial fica no repositório, o login só acontece uma vez (até expi
 
 ---
 
-## 📐 Regras da construção do projeto
+## 📐 Regras de construção do projeto
 
 - Identificadores, funções e estrutura de arquivos ficam em inglês.
 - Comentários no código ficam em português, reservados para decisões não óbvias - o "porquê", não o "o quê".
@@ -166,7 +166,7 @@ Nenhuma credencial fica no repositório, o login só acontece uma vez (até expi
 
 ---
 
-## 🚀 Instalação
+## 🔧 Instalação
 
 ```bash
 git clone https://github.com/lucas-h-rosa/tiktok-streak-automation.git
@@ -182,7 +182,7 @@ npm run setup
 
 ---
 
-## 🔐 Configuração de Ambiente
+## 🔐 Variáveis de Ambiente
 
 ```bash
 cp .env.example .env
@@ -304,12 +304,6 @@ Não versione `.env`, `.profile/` nem `logs/` - todos já estão no `.gitignore`
 
 ---
 
-## 📄 Licença
-
-Licenciado sob MIT. Sinta-se livre para usar, modificar e distribuir, mantendo o aviso de copyright e atribuindo crédito a **Lucas Hochmann Rosa**.
-
----
-
 ## 👨‍💻 Autor
 
 **Lucas Hochmann Rosa**
@@ -318,5 +312,11 @@ Licenciado sob MIT. Sinta-se livre para usar, modificar e distribuir, mantendo o
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
 - E-mail: contato.lucashrosa@gmail.com
+
+---
+
+## 📄 Licença
+
+Licenciado sob MIT. Sinta-se livre para usar, modificar e distribuir, mantendo o aviso de copyright e atribuindo crédito a **Lucas Hochmann Rosa**.
 
 ---
