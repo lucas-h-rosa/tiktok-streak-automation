@@ -317,5 +317,6 @@ Licensed under MIT. Feel free to use, modify, and distribute, while keeping the 
 - Repository: <https://github.com/lucas-h-rosa/tiktok-streak-automation>
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
+- Email: contato.lucashrosa@gmail.com
 
 ---
